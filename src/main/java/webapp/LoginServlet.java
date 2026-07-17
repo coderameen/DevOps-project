@@ -41,9 +41,9 @@ public class LoginServlet extends HttpServlet {
 		out.println("<head>");
 	out.println("</head>");
 		out.println("<body>");
-		out.println("<h1> welcome to Devops Training</h1>");
+		out.println("<h1> welcome to Coderameen Devops YouTube Playlist. </h1>");
 
-		out.println("<h1>This is my last application</h1>");
+		out.println("<h1>This is my application</h1>");
 
 		
 		
